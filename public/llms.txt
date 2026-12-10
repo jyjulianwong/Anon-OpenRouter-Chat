@@ -1,0 +1,16 @@
+# Anon OpenRouter Chat
+
+> A minimal web chat interface backed by OpenRouter, built with React and deployed to GitHub Pages. A Cloudflare Worker acts as a thin proxy that holds the OpenRouter API key server-side, so the key is never exposed in the browser. Chat settings and history stay in the user's browser.
+
+## Use
+
+- [Web app](https://anon-openrouter-chat.jyjwong.com/): Chat with any OpenRouter model. Supports image attachments, a configurable model, temperature, max tokens and system prompt, and JSON export/import of conversations.
+
+## Source
+
+- [README](https://github.com/jyjulianwong/Anon-OpenRouter-Chat/blob/main/README.md): Local development, Cloudflare Worker deployment and GitHub Pages CI/CD setup.
+- [GitHub repository](https://github.com/jyjulianwong/Anon-OpenRouter-Chat): Source code (Vite + React frontend, `worker/` Cloudflare Worker proxy).
+
+## Optional
+
+- [OpenRouter](https://openrouter.ai): The model gateway this app uses.
